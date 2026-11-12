@@ -12,7 +12,7 @@ const CONFERENCES_BY_YEAR = {
 			"place": "Okinawa Convention Center, Okinawa",
 			"date": "November 1-4, 2026",
 			"url": "https://isita.ieice.org/2026/",
-			"remarks": "Contributed talk ?/?"
+			"remarks": "“Quasi-Random Pooling Designs for Noisy Group Testing with Belief Propagation Decoding” 11/3"
 		},
 		{
 			"name": "九州大学IMI共同利用「エクスパンダーグラフにまつわる数理科学と応用2」",
