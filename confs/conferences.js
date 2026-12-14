@@ -51,7 +51,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "大阪組合せ論セミナー",
 			"place": "大阪公立大学文化交流センター",
 			"date": "5月22日",
-			"url": "http://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
+			"url": "https://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
 		},
 		{
 			"name": "電子情報通信学会 情報理論研究会 (IT)",
@@ -127,7 +127,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "大阪組合せ論セミナー",
 			"place": "大阪公立大学文化交流センター",
 			"date": "10月31日",
-			"url": "http://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html",
+			"url": "https://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html",
 			"remarks": "招待講演 “代数的手法による組合せデザインの構成法について”"
 		},
 		{
@@ -172,7 +172,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "大阪組合せ論セミナー",
 			"place": "大阪公立大学文化交流センター",
 			"date": "8月1日",
-			"url": "http://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
+			"url": "https://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
 		},
 		{
 			"name": "The 26th Conference of the International Linear Algebra Society",
@@ -478,7 +478,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第19回組合せ論若手研究集会",
 			"place": "慶應義塾大学矢上キャンパス",
 			"date": "2023年2月17日～18日",
-			"url": "http://www.comb.math.keio.ac.jp/wakate23/"
+			"url": "https://www.comb.math.keio.ac.jp/wakate23/"
 		},
 		{
 			"name": "電子情報通信学会 情報理論研究会（IT）・信号処理研究会（SIP）・無線通信システム研究会（RCS）",
@@ -602,7 +602,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "Stinson66 - New Advances in Designs, Codes and Cryptography",
 			"place": "The Fields Institute, Toronto (with virtual delivery)",
 			"date": "June 13-17, 2022",
-			"url": "http://www.fields.utoronto.ca/activities/21-22/Stinson66"
+			"url": "https://www.fields.utoronto.ca/activities/21-22/Stinson66"
 		},
 		{
 			"name": "International Conference on Coding and Cryptography 2022",
@@ -626,7 +626,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "早稲田整数論セミナー",
 			"place": "Zoom",
 			"date": "2022年4月22日, 16:30-18:00",
-			"url": "http://www.waseda.jp/sem-wnt/"
+			"url": "https://www.waseda.jp/sem-wnt/"
 		},
 		{
 			"name": "Catch-all Mathematical Colloquium of Japan",
@@ -672,13 +672,13 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第16回組合せゲーム・パズル研究集会",
 			"place": "Zoom",
 			"date": "2022年3月7日～8日",
-			"url": "http://www.alg.cei.uec.ac.jp/itohiro/Games/Game220307.html"
+			"url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/Game220307.html"
 		},
 		{
 			"name": "第18回組合せ論若手研究集会",
 			"place": "ハイブリット形式 (慶應義塾大学+Zoom)",
 			"date": "2022年2月17日～18日",
-			"url": "http://www.comb.math.keio.ac.jp/wakate22/"
+			"url": "https://www.comb.math.keio.ac.jp/wakate22/"
 		},
 		{
 			"name": "人工知能学会 第119回人工知能基本問題研究会・情報処理学会 第186回アルゴリズム研究会",
@@ -715,7 +715,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "実験計画法とその周辺・オンラインセミナー",
 			"place": "Zoom (愛知県立大学より配信)",
 			"date": "2021年12月10日, 11:30-12:30",
-			"url": "http://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
+			"url": "https://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
 		},
 		{
 			"name": "Colloquium on Combinatorial Designs (组合设计青年论坛)",
@@ -739,7 +739,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "実験計画法とその周辺・オンラインセミナー",
 			"place": "Zoom",
 			"date": "2021年11月25日, 10:30-12:00",
-			"url": "http://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
+			"url": "https://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
 		},
 		{
 			"name": "Catch-all Mathematical Colloquium of Japan",
@@ -751,13 +751,13 @@ const CONFERENCES_BY_YEAR = {
 			"name": "実験計画法とその周辺・オンラインセミナー",
 			"place": "Zoom (愛知県立大学より配信)",
 			"date": "2021年11月4日, 13:00-14:30",
-			"url": "http://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
+			"url": "https://www.ist.aichi-pu.ac.jp/~hirao/design_seminar.html"
 		},
 		{
 			"name": "大阪大学AI・データ利活用研究会 第21回",
 			"place": "Zoom",
 			"date": "2021年10月22日, 18:15-20:15",
-			"url": "http://www-mmds.sigmath.es.osaka-u.ac.jp/structure/activity/ai_data.php?id=24"
+			"url": "https://www-mmds.sigmath.es.osaka-u.ac.jp/structure/activity/ai_data.php?id=24"
 		},
 		{
 			"name": "Catch-all Mathematical Colloquium of Japan",
@@ -769,7 +769,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "The 2021 IEEE Information Theory Workshop (ITW2021)",
 			"place": "Zoom",
 			"date": "October 17-21, 2021",
-			"url": "http://itw2021.org/"
+			"url": "https://itw2021.org/"
 		},
 		{
 			"name": "Colloquium on Combinatorial Designs (组合设计青年论坛)",
@@ -781,7 +781,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第62回大阪組合せ論セミナー",
 			"place": "Zoom (大阪梅田より配信)",
 			"date": "2021年10月16日, 13:30-17:00",
-			"url": "http://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
+			"url": "https://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
 		},
 		{
 			"name": "CMSA (Combinatorial Mathematics Society of Australasia) Seminar",
@@ -799,7 +799,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "日本数学会2021年度秋季総合分科会",
 			"place": "Zoom (千葉大学主催)",
 			"date": "2021年9月14日～17日",
-			"url": "http://www.mathsoc.jp/activity/meeting/chiba21sept/",
+			"url": "https://www.mathsoc.jp/activity/meeting/chiba21sept/",
 			"remarks": "講演題目：Searching for edges in a multi-partite graph (応用数学分科会) 9/14"
 		},
 		{
@@ -812,7 +812,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "名古屋組合せ論セミナー (実験計画法とその周辺・オンラインセミナーと共同開催)",
 			"place": "Zoom",
 			"date": "2021年7月19日, 14:30-16:00",
-			"url": "http://www.ist.aichi-pu.ac.jp/~hirao/nagoya_seminar.html",
+			"url": "https://www.ist.aichi-pu.ac.jp/~hirao/nagoya_seminar.html",
 			"remarks": "講演題目：SATソルバーの組合せデザイン問題への応用事例"
 		},
 		{
@@ -868,13 +868,13 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第60回大阪組合せ論セミナー",
 			"place": "Zoom (大阪梅田より配信)",
 			"date": "2021年4月17日, 13:30-17:00",
-			"url": "http://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
+			"url": "https://sv2-mat.ist.osaka-u.ac.jp/~higashitani/seminar.html"
 		},
 		{
 			"name": "2021年度第1回の早稲田大学整数論セミナー",
 			"place": "Zoom",
 			"date": "2021年4月9日, 16:30-18:00",
-			"url": "http://www.waseda.jp/sem-wnt/index.html"
+			"url": "https://www.waseda.jp/sem-wnt/index.html"
 		},
 		{
 			"name": "CMSA (Center of Mathematical Sciences and Applications, Harvard) Math-Science Literature Lecture Series",
@@ -943,7 +943,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "2020年度第5回の早稲田大学整数論セミナー",
 			"place": "Zoom",
 			"date": "2020年12月18日, 16:30-18:00",
-			"url": "http://www.waseda.jp/sem-wnt/index.html"
+			"url": "https://www.waseda.jp/sem-wnt/index.html"
 		},
 		{
 			"name": "CMSA one-day workshop",
@@ -961,7 +961,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "2020成都数论及其应用线上研讨会",
 			"place": "腾讯会议（四川大学）",
 			"date": "2020年11月21日～23日",
-			"url": "http://math.scu.edu.cn/info/1031/7623.htm"
+			"url": "https://math.scu.edu.cn/info/1031/7623.htm"
 		},
 		{
 			"name": "CMSA (Combinatorial Mathematics Society of Australasia) seminar",
@@ -986,7 +986,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第6回有限体理論とその擬似乱数系列生成への応用ワークショップ",
 			"place": "WebEx",
 			"date": "2020年9月28日～29日",
-			"url": "http://isec.ec.okayama-u.ac.jp/fftprsws2020/"
+			"url": "https://isec.ec.okayama-u.ac.jp/fftprsws2020/"
 		},
 		{
 			"name": "组合设计青年论坛 (Colloquium on Combinatorial Designs)",
@@ -1023,7 +1023,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "2020成都有限域及其应用线上研讨会",
 			"place": "腾讯会议（四川大学）",
 			"date": "2020年8月29日～30日",
-			"url": "http://math.scu.edu.cn/info/1031/7377.htm"
+			"url": "https://math.scu.edu.cn/info/1031/7377.htm"
 		},
 		{
 			"name": "Japanese Conference on Combinatorics and its Applications (JCCA-2020)・離散数学とその応用研究集会2020 (DMIA2020)・スペクトラルグラフ理論および周辺領域第9回研究集会 (SGT9)",
@@ -1042,7 +1042,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第17回 RIMS 共同研究「組合せ最適化セミナー」",
 			"place": "Zoom",
 			"date": "2020年8月5日～7日",
-			"url": "http://www.kurims.kyoto-u.ac.jp/coss/coss2020/coss2020.html"
+			"url": "https://www.kurims.kyoto-u.ac.jp/coss/coss2020/coss2020.html"
 		},
 		{
 			"name": "Shandong University Mathamtics Summer Course 2020 <a target=\"_blank\" href=\"https://www.math.sdu.edu.cn/info/1020/13396.htm\">\"Extremal Combinatorics\"</a> and <a target=\"_blank\" href=\"https://www.math.sdu.edu.cn/info/1020/13584.htm\">\"Ergodic Ramsey Theory\"</a>",
@@ -1131,7 +1131,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "<del>第16回組合せ論若手研究集会</del>",
 			"place": "<del>慶應義塾大学矢上キャンパス</del>",
 			"date": "<del>2020年2月27日〜28日</del>",
-			"url": "http://www.comb.math.keio.ac.jp/wakate20/",
+			"url": "https://www.comb.math.keio.ac.jp/wakate20/",
 			"remarks": "開催中止"
 		},
 		{
@@ -1169,7 +1169,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "研究集会「実験計画法と符号および関連する組合せ構造」2019",
 			"place": "湯田温泉（山口県）",
 			"date": "2019年11月14日〜16日",
-			"url": "http://manau.jp/onsn2019/",
+			"url": "https://manau.jp/onsn2019/",
 			"remarks": "“グループテスト入門”（招待講演）11/16"
 		},
 		{
@@ -1209,7 +1209,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第15回組合せ論若手研究集会",
 			"place": "慶應義塾大学（矢上キャンパス）",
 			"date": "2019年2月21日～22日",
-			"url": "http://www.comb.math.keio.ac.jp/wakate19/"
+			"url": "https://www.comb.math.keio.ac.jp/wakate19/"
 		},
 		{
 			"name": "The 17th Japan-Korea Workshop on Algebra and Combinatorics",
@@ -1240,7 +1240,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "RIMS共同研究「代数的組合せ論と関連する群と代数の研究」",
 			"place": "京都大学",
 			"date": "2018年12月10日〜13日",
-			"url": "http://sphere.w3.kanazawa-u.ac.jp/2018RIMS.html"
+			"url": "https://sphere.w3.kanazawa-u.ac.jp/2018RIMS.html"
 		},
 		{
 			"name": "The 4th Japan-Sino Symposium on Graph Theory, Combinatorics and Their Applications",
@@ -1294,14 +1294,14 @@ const CONFERENCES_BY_YEAR = {
 			"name": "Japanese Conference on Combinatorics and its Applications (JCCA2018)",
 			"place": "Sendai International Center, Sendai, Japan",
 			"date": "May 20-24, 2018",
-			"url": "http://infoshako.sk.tsukuba.ac.jp/jcca/JCCA18/index.html",
+			"url": "https://infoshako.sk.tsukuba.ac.jp/jcca/JCCA18/index.html",
 			"remarks": "“On mutually 3-orthogonal diagonal cubes” (Contributed Talk) 5/24 \\\\“Adjacency properties of graphs analogous to the countable random graph, their links with combinatorial designs and arrays” (Special Talk in Mini Symposium: Finite Combinatorics and Infinite Combinatorics) 5/24"
 		},
 		{
 			"name": "電子情報通信学会・情報理論研究会（IT）・マルチメディア情報ハイディング・エンリッチメント研究会（EMM）",
 			"place": "東京工業大学",
 			"date": "2018年5月17日～18日",
-			"url": "http://www.ieice.org/ken/program/index.php?tgs_regid=9330f9a761128b6907ef352400e723e5e409a63d09d1f0886fbf4290f402c5c5&tgid=IEICE-IT&lang="
+			"url": "https://www.ieice.org/ken/program/index.php?tgs_regid=9330f9a761128b6907ef352400e723e5e409a63d09d1f0886fbf4290f402c5c5&tgid=IEICE-IT&lang="
 		},
 		{
 			"name": "第2回組合せ論・モデル理論セミナー",
@@ -1334,19 +1334,19 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第３回代数的組合せ論「仙台勉強会」～離散構造解析を中心として～",
 			"place": "東北大学",
 			"date": "2018年3月5日～9日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/School2018/"
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/School2018/"
 		},
 		{
 			"name": "Hadamard matrices and their applications",
 			"place": "東北大学",
 			"date": "2018年1月26日～27日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/Hadamard2018/"
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/Hadamard2018/"
 		},
 		{
 			"name": "5th International Combinatorics Conference (5ICC)",
 			"place": "Monash University, Australia",
 			"date": "Dec 4-9, 2017",
-			"url": "http://www.monash.edu/5icc/index.html",
+			"url": "https://www.monash.edu/5icc/index.html",
 			"remarks": "“Locating arrays with error-correcting ability” (Contributed Talk) 12/4"
 		},
 		{
@@ -1374,14 +1374,14 @@ const CONFERENCES_BY_YEAR = {
 			"name": "Japanese Conference on Combinatorics and its Applications (JCCA-2017)・離散数学とその応用研究集会2017",
 			"place": "熊本大学",
 			"date": "2017年8月17日〜19日",
-			"url": "http://infoshako.sk.tsukuba.ac.jp/jcca/JCCA-2017/index.html",
+			"url": "https://infoshako.sk.tsukuba.ac.jp/jcca/JCCA-2017/index.html",
 			"remarks": "“On separably existentially closed graphs” 8/17"
 		},
 		{
 			"name": "電子情報通信学会・情報理論研究会（IT）",
 			"place": "千葉大学",
 			"date": "2017年7月13日〜14日",
-			"url": "http://www.ieice.org/ken/program/index.php?tgs_regid=5f73a68bf5efbd38a6b90322a0b0b90b644ccc0778cf9d130e334dac44ef6c33&tgid=IEICE-IT&lang="
+			"url": "https://www.ieice.org/ken/program/index.php?tgs_regid=5f73a68bf5efbd38a6b90322a0b0b90b644ccc0778cf9d130e334dac44ef6c33&tgid=IEICE-IT&lang="
 		},
 		{
 			"name": "第３４回代数的組合せ論シンポジウム",
@@ -1413,13 +1413,13 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第2回代数的組合せ論「仙台勉強会」",
 			"place": "東北大学",
 			"date": "2017年3月7日～8日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/School2017/index.html"
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/School2017/index.html"
 		},
 		{
 			"name": "第13回組合せ論若手研究集会",
 			"place": "慶應義塾大学（矢上キャンパス）",
 			"date": "2017年3月1日～2日",
-			"url": "http://www.comb.math.keio.ac.jp/wakate17/"
+			"url": "https://www.comb.math.keio.ac.jp/wakate17/"
 		},
 		{
 			"name": "科研費シンポジウム「統計的モデリングと計算アルゴリズムの数理と展開」",
@@ -1444,14 +1444,14 @@ const CONFERENCES_BY_YEAR = {
 			"name": "東北大学情報科学研究科 純粋・応用数学研究センター 第77回組合せ論セミナー",
 			"place": "東北大学",
 			"date": "2016年12月9日",
-			"url": "http://www.math.is.tohoku.ac.jp/~combin/",
+			"url": "https://www.math.is.tohoku.ac.jp/~combin/",
 			"remarks": "口頭発表(12/9)"
 		},
 		{
 			"name": "研究集会「実験計画法と符号および関連する組合せ構造 2016」",
 			"place": "秋保リゾートホテルクレセント（宮城県）",
 			"date": "2016年11月28日～30日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/Akiu2016/",
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/Akiu2016/",
 			"remarks": "セッション座長"
 		},
 		{
@@ -1478,7 +1478,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "The Japanese Conference on Combinatorics and its Applications (JCCA 2016)",
 			"place": "Kyoto University, Japan",
 			"date": "May 21-25, 2016",
-			"url": "http://infoshako.sk.tsukuba.ac.jp/jcca/JCCA16/",
+			"url": "https://infoshako.sk.tsukuba.ac.jp/jcca/JCCA16/",
 			"remarks": "口頭発表(5/24)"
 		},
 		{
@@ -1500,7 +1500,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "ミニ集会「代数的組合せ論とその周辺」",
 			"place": "東北大学",
 			"date": "2016年3月8日～3月9日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/Sendai2016/"
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/Sendai2016/"
 		},
 		{
 			"name": "The 4th Japan-Taiwan Conference on Combinatorics and its Applications (JTCCA)",
@@ -1573,7 +1573,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第1回代数的組合せ論「仙台勉強会」",
 			"place": "東北大学",
 			"date": "2015年5月8日～9日",
-			"url": "http://www.math.is.tohoku.ac.jp/~mharada/School2015/"
+			"url": "https://www.math.is.tohoku.ac.jp/~mharada/School2015/"
 		}
 	],
 	"2014": [
@@ -1606,7 +1606,7 @@ const CONFERENCES_BY_YEAR = {
 			"name": "研究集会「実験計画法およびその周辺の組合せ構造2014」",
 			"place": "城崎国際アートセンター（兵庫県）",
 			"date": "2014年12月13日～15日",
-			"url": "http://www.ist.aichi-pu.ac.jp/~hirao/kinosaki2014/kinosaki2014.html",
+			"url": "https://www.ist.aichi-pu.ac.jp/~hirao/kinosaki2014/kinosaki2014.html",
 			"remarks": "世話人，口頭発表"
 		},
 		{
@@ -1620,14 +1620,14 @@ const CONFERENCES_BY_YEAR = {
 			"name": "The Japanese Conference on Combinatorics and its Applications (JCCA2014)",
 			"place": "University of Tsukuba, Japan",
 			"date": "Aug 25-29, 2014",
-			"url": "http://infoshako.sk.tsukuba.ac.jp/jcca/JCCA14/index.html",
+			"url": "https://infoshako.sk.tsukuba.ac.jp/jcca/JCCA14/index.html",
 			"remarks": "口頭発表"
 		},
 		{
 			"name": "離散数学とその応用研究集会2014",
 			"place": "新潟総合テレビ ゆめディア",
 			"date": "2014年8月20日～22日",
-			"url": "http://mathweb.sc.niigata-u.ac.jp/~y-suzuki/",
+			"url": "https://mathweb.sc.niigata-u.ac.jp/~y-suzuki/",
 			"remarks": "セッション座長"
 		},
 		{
@@ -1655,13 +1655,13 @@ const CONFERENCES_BY_YEAR = {
 			"name": "第31回代数的組合せ論シンポジウム",
 			"place": "東北大学",
 			"date": "2014年6月19日～20日",
-			"url": "http://www.math.is.tohoku.ac.jp/~combin/ac2014/"
+			"url": "https://www.math.is.tohoku.ac.jp/~combin/ac2014/"
 		},
 		{
 			"name": "代数的組合せ論「夏の学校2014」",
 			"place": "秋保リゾートホテルクレセント（宮城県）",
 			"date": "2014年6月15日～18日",
-			"url": "http://www.math.is.tohoku.ac.jp/~combin/ac2014/summer_school.html"
+			"url": "https://www.math.is.tohoku.ac.jp/~combin/ac2014/summer_school.html"
 		},
 		{
 			"name": "Wilsonを囲む研究会",

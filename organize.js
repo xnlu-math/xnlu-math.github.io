@@ -87,7 +87,7 @@ var confURL=[
 	"https://sites.google.com/view/doe2018/",
 	"https://sites.google.com/view/tjcc2018/",
 	"https://sites.google.com/view/yugawara2017",
-	"http://www.ist.aichi-pu.ac.jp/~hirao/kinosaki2014/kinosaki2014.html"]
+	"https://www.ist.aichi-pu.ac.jp/~hirao/kinosaki2014/kinosaki2014.html"]
 
 var confRmks=[
 	"世話人：佐竹翔平, 籾原幸二, <u>盧暁南</u>",
