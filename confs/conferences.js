@@ -8,6 +8,25 @@
 const CONFERENCES_BY_YEAR = {
 	"2026": [
 		{
+			"name": "GII-SDAS 2027: Statistics and Discrete/Algebraic Structures for Generation, Identification, and Inference",
+			"place": "The Institute of Statistical Mathematics, Tokyo",
+			"date": "January 5-6, 2027",
+			"url": "https://sites.google.com/view/gii-sdas-2027-workshop/",
+			"remarks": "Organizing Committee Member \\\\ Talk (title TBA)"
+		},
+		{
+			"name": "2026年度応用数学合同研究集会",
+			"place": "龍谷大学 瀬田キャンパス",
+			"date": "12月17日～19日",
+			"url": "https://www.mathsoc.jp/section/appliedmath/CAM/2026/"
+		},
+		{
+			"name": "The 5th Conference on Experimental Design and Analysis in Memory of Academician Ching-Shui Cheng (CEDA 2026)",
+			"place": "Academia Sinica, Taipei, and Microsoft Teams (Online participation)",
+			"date": "December 5-7, 2026",
+			"url": "https://www3.stat.sinica.edu.tw/ceda2026/"
+		},
+		{
 			"name": "The International Symposium on Information Theory and Its Applications (ISITA) 2026",
 			"place": "Okinawa Convention Center, Okinawa",
 			"date": "November 1-4, 2026",

@@ -6,6 +6,7 @@ Organized Workshops by Xiao-Nan LU
 
 
 var confPref=[
+	"Organizing Committee Member of",
 	"",
 	"",
 	"",
@@ -20,6 +21,7 @@ var confPref=[
 	""]
 
 var confSuf=[
+	"",
 	"世話人",
 	"",
 	"",
@@ -34,6 +36,7 @@ var confSuf=[
 	"世話人"]
 
 var confName=[
+	"GII-SDAS 2027: Statistics and Discrete/Algebraic Structures for Generation, Identification, and Inference",
 	"研究集会「デザインと符号および関連する組合せ構造2025」",
 	"電子情報通信学会 2023年度ソサイエティ大会",
 	"Japanese Conference on Combinatorics and its Applications (JCCA-2023)・離散数学とその応用研究集会2023",
@@ -48,6 +51,7 @@ var confName=[
 	"研究集会「実験計画法およびその周辺の組合せ構造2014」"]
 
 var confPlace=[
+	"The Institute of Statistical Mathematics（統計数理研究所）, Tokyo, Japan",
 	"熊本市国際交流会館",
 	"名古屋大学 (東山キャンパス)",
 	"愛知教育大学とオンラインのハイブリッド開催",
@@ -62,6 +66,7 @@ var confPlace=[
 	"城崎国際アートセンター（兵庫県）"]
 
 var confData=[
+	"Jan 5-6, 2027",
 	"2025年12月13日〜14日",
 	"2023年9月12日〜15日",
 	"2023年8月28～30日",
@@ -76,6 +81,7 @@ var confData=[
 	"2014年12月13日～15日"]
 
 var confURL=[
+	"https://sites.google.com/view/gii-sdas-2027-workshop/",
 	"https://sites.google.com/view/design-code-comb-2025/",
 	"https://www.ieice.org/jpn_r/activities/taikai/society/2023/index.html",
 	"https://sites.google.com/view/jcca-dmia-2023/",
@@ -90,6 +96,7 @@ var confURL=[
 	"https://www.ist.aichi-pu.ac.jp/~hirao/kinosaki2014/kinosaki2014.html"]
 
 var confRmks=[
+	"Organizing Committee: <u>Xiao-Nan Lu</u>, Shuhei Mano, Ryoko Oishi-Tomiyasu, Masanori Sawa",
 	"世話人：佐竹翔平, 籾原幸二, <u>盧暁南</u>",
 	"企画セッション「組合せ論と情報理論 ー最新動向と展望ー」オーガナイザー (情報理論研専)",
 	"ミニシンポジウム「符号・暗号・人工知能」世話人：顧玉杰, <u>盧暁南</u>, 角田有",
