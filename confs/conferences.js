@@ -12,7 +12,7 @@ const CONFERENCES_BY_YEAR = {
 			"place": "The Institute of Statistical Mathematics, Tokyo",
 			"date": "January 5-6, 2027",
 			"url": "https://sites.google.com/view/gii-sdas-2027-workshop/",
-			"remarks": "Organizing Committee Member \\\\ Talk (title TBA)"
+			"remarks": "Organizing Committee Member \\\\ “Group testing as screening experiments: pool selection and optimal supersaturated designs” 1/5"
 		},
 		{
 			"name": "2026年度応用数学合同研究集会",
